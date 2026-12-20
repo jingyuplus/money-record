@@ -3,8 +3,8 @@
   "short_name": "记账",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f5f6f8",
-  "theme_color": "#00b578",
+  "background_color": "#f3f4fa",
+  "theme_color": "#3b3795",
   "icons": [
     {
       "src": "/favicon.svg",
